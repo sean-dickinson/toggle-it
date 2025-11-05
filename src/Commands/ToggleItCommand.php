@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace BTP\ToggleIt\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class ToggleItCommand extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'toggle-it';
 
     public $description = 'My command';
 
