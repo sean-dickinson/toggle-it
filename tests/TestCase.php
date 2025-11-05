@@ -2,9 +2,9 @@
 
 namespace BTP\ToggleIt\Tests;
 
+use BTP\ToggleIt\ToggleItServiceProvider;
 use Illuminate\Database\Eloquent\Factories\Factory;
 use Orchestra\Testbench\TestCase as Orchestra;
-use BTP\ToggleIt\ToggleItServiceProvider;
 
 class TestCase extends Orchestra
 {

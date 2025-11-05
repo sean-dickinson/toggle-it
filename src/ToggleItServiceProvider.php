@@ -2,9 +2,9 @@
 
 namespace BTP\ToggleIt;
 
+use BTP\ToggleIt\Commands\ToggleItCommand;
 use Spatie\LaravelPackageTools\Package;
 use Spatie\LaravelPackageTools\PackageServiceProvider;
-use BTP\ToggleIt\Commands\ToggleItCommand;
 
 class ToggleItServiceProvider extends PackageServiceProvider
 {
